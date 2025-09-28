@@ -1,0 +1,8 @@
+###
+GET http://localhost:8080/ask?
+    question=schedule dog with id 1 and name dog1 or list all dogs, I need calm dog
+
+###
+GET http://localhost:8080/ask?
+    question=schedule for bella
+
